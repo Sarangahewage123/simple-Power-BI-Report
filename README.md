@@ -31,6 +31,5 @@ This project transforms raw retail sales data into actionable business insights 
 2. Open it using **Microsoft Power BI Desktop**.
 3. Use the **Category** dropdown slicer on the dashboard to explore specific product performance.
 
-## 📸 Dashboard Preview
-![Super Mart Sales Analysis Dashboard](reportpage.png)
+
 
