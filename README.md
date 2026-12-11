@@ -26,10 +26,7 @@ This project transforms raw retail sales data into actionable business insights 
 * **Power Query** (Data Cleaning & Transformation)
 * **DAX (Data Analysis Expressions)** (Custom Measures & KPIs)
 
-## 📂 How to View
-1. Download the `.pbix` file from this repository.
-2. Open it using **Microsoft Power BI Desktop**.
-3. Use the **Category** dropdown slicer on the dashboard to explore specific product performance.
+
 
 
 
